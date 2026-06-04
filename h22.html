@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h2>JS math,Methods and Loops</h2>
+    <p>Numbers form 1 to 10 are chosen randomly:</p>
+    <p id="result"></p>
+    <!-- this script is for the random numbers -->
+    <script>
+        var number = " 20 ";
+        for (var i = 1; i < 11; i++) {
+            number += "<br>";
+        }
+        document.write("The random value is " + Math.floor(Math.random() * 100));
+        
+    </script>
+    <br>
+    <br>
+    <!-- this script is for the date in real time -->
+    <script>
+        var date = new Date();
+            document.write("Today's Date is " + date.getDate()+"/"+(date.getMonth()+1)+"/"+date.getFullYear());
+    </script>
+
+</body>
+
+</html>
